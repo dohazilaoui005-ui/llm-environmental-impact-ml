@@ -1,0 +1,2 @@
+# reserve a Nouha, et a qui veut rendre les scenes
+manim>=0.18
